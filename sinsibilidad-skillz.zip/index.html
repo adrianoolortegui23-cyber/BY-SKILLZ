@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Sensibilidad Free Fire – Skillz</title>
+
+  <!-- Manifest PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#4f46e5">
+
+  <!-- Icono -->
+  <link rel="icon" href="icons/icon-192.png">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111827;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+    h1 {
+      color: #4f46e5;
+    }
+    .btn {
+      background: #4f46e5;
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Generador de Sensibilidad FF</h1>
+  <p>Bienvenido Skillz 🎯</p>
+  <button class="btn" onclick="alert('Aquí irá tu lógica de sensibilidad 🚀')">Generar</button>
+
+  <script>
+    // Registrar service worker
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js")
+        .then(reg => console.log("Service Worker registrado:", reg.scope))
+        .catch(err => console.error("Error al registrar el Service Worker:", err));
+    }
+  </script>
+</body>
+</html>
